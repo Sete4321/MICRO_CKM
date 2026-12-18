@@ -1,0 +1,15 @@
+# data and outputs (kept outside the repository; set CKM_BASE)
+out/
+raw/
+ref/
+microbiome/
+tmp/
+*.gz
+*.rds
+*.log
+# official LDSC (fetched by scripts/install_ldsc.sh)
+external/
+# R
+.Rhistory
+.RData
+.Rproj.user/

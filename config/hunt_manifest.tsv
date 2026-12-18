@@ -1,0 +1,14 @@
+gcst	trait	N	md5
+GCST90667379	Gut microbial functional pathway relative abundance (KEGG-module M00443: SenX3-RegX3 (phosphate starvation response) two-component regulatory system)	12652	cc7d6360c1d536f4c25b1b3586bebb36
+GCST90667428	Gut microbial functional pathway relative abundance (KEGG-module M00518: GlnK-GlnL (glutamine utilization) two-component regulatory system)	12652	5559b385e91637e445567cfe9f300093
+GCST90667521	Gut microbial functional pathway relative abundance (KEGG-module M00719: Ihk-Irr (virulence regulation) two-component regulatory system)	12652	f267bd1e5a06cc98f3cdb6755f0a8645
+GCST90667537	Gut microbial functional pathway relative abundance (KEGG-module M00747: Bacitracin transport system)	12652	7a2add3befdbe817275d2e12d0cb8063
+GCST90666542	Gut microbiota alpha diversity (Shannon index)	12648	fd438b72aa5ca567c729666ea27fd89c
+GCST90666546	Gut microbiota relative abundance (hMGS.00004: Bifidobacterium adolescentis)	12652	d22d1adec31582214fbbd7c532a5a21d
+GCST90666557	Gut microbiota relative abundance (hMGS.00019: Bifidobacterium bifidum)	12652	51cd81e05e3e9f105e0eff4581c47189
+GCST90666743	Gut microbiota relative abundance (hMGS.00526: Agathobacter sp000434275)	12652	55b6b1dc6e289876d029f55577cd5244
+GCST90666813	Gut microbiota relative abundance (hMGS.01048: Coprobacillus cateniformis)	12652	a4efea9e1b896b0331a8c21538be769d
+GCST90667189	Gut microbial functional pathway relative abundance (KEGG-module M00168: CAM (Crassulacean acid metabolism), dark)	12652	f5d9e88776e32a34bbc73e01c6c3f837
+GCST90667241	Gut microbial functional pathway relative abundance (KEGG-module M00228: Putative glutamine transport system)	12652	e7f6fbe90ce7ffea0cd5ff74f9d51424
+GCST90667245	Gut microbial functional pathway relative abundance (KEGG-module M00233: Glutamate transport system)	12652	47101af8c953b75b8240160aef451d1e
+GCST90667255	Gut microbial functional pathway relative abundance (KEGG-module M00244: Putative zinc/manganese transport system)	12652	ec196733df440141730a9853ca48d0f6
